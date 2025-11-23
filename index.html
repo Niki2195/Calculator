@@ -1,0 +1,68 @@
+<!-- Указываем тип документа -->
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <!-- Устанавливаем кодировку -->
+    <meta charset="UTF-8" />
+
+    <!-- Адаптивная верстка -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Заголовок -->
+    <title>Pro Calculator</title>
+
+    <!-- Подключаем стили -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- Главный контейнер калькулятора -->
+    <div class="calculator">
+      <!-- Экран -->
+      <input id="display" type="text" readonly />
+
+      <!-- История вычислений -->
+      <div class="history" id="history"></div>
+
+      <!-- Кнопки калькулятора -->
+      <div class="buttons">
+        <!-- Кнопки цифр и операторов -->
+        <button class="btn">7</button>
+        <button class="btn">8</button>
+        <button class="btn">9</button>
+        <button class="btn operator">/</button>
+
+        <button class="btn">4</button>
+        <button class="btn">5</button>
+        <button class="btn">6</button>
+        <button class="btn operator">*</button>
+
+        <button class="btn">1</button>
+        <button class="btn">2</button>
+        <button class="btn">3</button>
+        <button class="btn operator">-</button>
+
+        <button class="btn">0</button>
+        <button class="btn">.</button>
+
+        <!-- Кнопка 'равно' -->
+        <button class="btn equals">=</button>
+
+        <!-- Кнопка 'плюс' -->
+        <button class="btn operator">+</button>
+
+        <!-- Кнопка удаления 1 символа -->
+        <button class="btn delete">⌫</button>
+
+        <!-- Кнопка сброса -->
+        <button class="btn clear">C</button>
+
+        <!-- Переключатель темы -->
+        <button class="btn theme">🌙</button>
+      </div>
+    </div>
+
+    <!-- Подключаем JS -->
+    <script src="script.js"></script>
+  </body>
+</html>
